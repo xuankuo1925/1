@@ -1,0 +1,18 @@
+# *
+User-agent: *
+Allow: /
+
+# test-bot
+User-agent: test-bot
+Allow: /contact
+Allow: /about
+
+# black-listed-bot
+User-agent: black-listed-bot
+Disallow: /admin
+
+# Host
+Host: https://soraflows.com
+
+# Sitemaps
+Sitemap: https://soraflows.com/sitemap.xml
